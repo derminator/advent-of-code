@@ -7,5 +7,6 @@
       <sourceFolder url="file://$MODULE_DIR$/advent-of-code_2022" isTestSource="false" />
     </content>
     <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" name="jetbrains.kotlinx.coroutines.core" level="project" />
   </component>
 </module>

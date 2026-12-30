@@ -5,12 +5,21 @@
     <option name="linkedExternalProjectsSettings">
       <GradleProjectSettings>
         <option name="externalProjectPath" value="$PROJECT_DIR$/advent-of-code_2020" />
+        <option name="gradleJvm" value="25" />
         <option name="modules">
           <set>
             <option value="$PROJECT_DIR$/advent-of-code_2020" />
           </set>
         </option>
         <option name="resolveExternalAnnotations" value="true" />
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/advent-of-code_2026" />
+        <option name="modules">
+          <set>
+            <option value="/var/home/michael/IdeaProjects/advent-of-code/advent-of-code_2026" />
+          </set>
+        </option>
       </GradleProjectSettings>
     </option>
     <option name="parallelModelFetch" value="true" />
