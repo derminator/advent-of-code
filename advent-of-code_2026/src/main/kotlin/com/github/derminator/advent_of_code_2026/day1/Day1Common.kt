@@ -1,6 +1,6 @@
 package com.github.derminator.advent_of_code_2026.day1
 
-object Common {
+object Day1Common {
     private val input = this::class.java.getResourceAsStream("input.txt")?.use { it.readBytes().decodeToString() }
         ?: error("Cannot read input")
 
