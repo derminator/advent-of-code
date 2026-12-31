@@ -1,1 +1,3 @@
 .gradle/
+**/input.txt
+build/

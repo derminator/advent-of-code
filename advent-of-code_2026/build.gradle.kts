@@ -2,7 +2,7 @@ plugins {
     kotlin("jvm") version "2.4.21"
 }
 
-group = "com.github.derminator.advent-of-code-2026"
+group = "com.github.derminator.advent_of_code_2026"
 version = "1.0-SNAPSHOT"
 
 repositories {
