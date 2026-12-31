@@ -5,4 +5,5 @@ object Common {
         ?: error("Cannot read input")
 
     val ids = input.lines().filter { it.isNotBlank() }.map { it.toInt() }
+    val frequencyOfIds = ids.groupingBy { it }.eachCount().entries.sortedByDescending { it.value }
 }
