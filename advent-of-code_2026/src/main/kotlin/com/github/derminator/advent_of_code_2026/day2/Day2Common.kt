@@ -8,3 +8,29 @@ object Day2Common {
 
     val instructions = instructionLine.toCharArray()
 }
+
+enum class Waypoint {
+    R,
+    O,
+    Y,
+    G,
+    B,
+    V,
+}
+
+class RobotPosition {
+    private var currentWaypoint: Waypoint = Waypoint.R
+    var travelDistance: Int = 0
+        private set
+
+    fun moveTo(waypoint: Waypoint) {
+        val distance = distanceTo(waypoint)
+        currentWaypoint = waypoint
+        travelDistance += distance
+    }
+
+    fun distanceTo(waypoint: Waypoint): Int {
+        val rawDistance = waypoint.ordinal - currentWaypoint.ordinal
+        return if (rawDistance > 0) rawDistance else Waypoint.entries.size + rawDistance
+    }
+}
